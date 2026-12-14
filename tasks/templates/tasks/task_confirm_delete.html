@@ -1,0 +1,16 @@
+{% extends "tasks/base.html" %}
+
+{% block page_header %}
+    <h1>Удаление задачи</h1>
+{% endblock page_header %}
+
+{% block content %}
+    <p>Вы действительно хотите удалить задачу
+        «{{ task.title }}»? Это действие нельзя отменить.</p>
+    <form method="post" action="{% url 'tasks:task_delete' task.id %}">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Да, удалить</button>
+        <a class="btn btn-outline-secondary"
+           href="{% url 'tasks:task_list' %}">Отмена</a>
+    </form>
+{% endblock content %}

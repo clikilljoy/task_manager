@@ -1,0 +1,103 @@
+[
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$yheCsXu8eGssbPUc0XzeWg$kxz9LNaho77EXG5FOGWgPIFVwLAYewcH3dn5bp2noGM=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-13T10:04:50.573Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$r5KqIUfnviQsH1KPrY3gNx$6Io4NmdHgdIkPUgvgzLbFqjS2dadI4WpChoWEWkxs8k=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "demo_user",
+    "first_name": "",
+    "last_name": "",
+    "email": "demo@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-13T10:04:50.711Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 1,
+  "fields": {
+    "owner": 1,
+    "title": "Сдать отчёт по практике",
+    "description": "Оформить титульный лист и приложить ссылки на GitHub и сервер.",
+    "date_added": "2026-12-13T10:04:50.852Z",
+    "due_date": "2026-12-15T13:04:50.851Z",
+    "priority": "H",
+    "completed": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 2,
+  "fields": {
+    "owner": 1,
+    "title": "Подготовиться к собеседованию",
+    "description": "Повторить вопросы по Django: ORM, middleware, формы.",
+    "date_added": "2026-12-13T10:04:50.853Z",
+    "due_date": "2026-12-18T10:04:50.851Z",
+    "priority": "N",
+    "completed": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "title": "Оплатить хостинг",
+    "description": "Продлить сервер до конца месяца.",
+    "date_added": "2026-12-13T10:04:50.853Z",
+    "due_date": "2026-12-12T10:04:50.851Z",
+    "priority": "H",
+    "completed": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "title": "Купить книгу по Python",
+    "description": "«Изучаем Python» — добавить в корзину.",
+    "date_added": "2026-12-13T10:04:50.853Z",
+    "due_date": null,
+    "priority": "L",
+    "completed": false
+  }
+},
+{
+  "model": "tasks.task",
+  "pk": 5,
+  "fields": {
+    "owner": 1,
+    "title": "Настроить Docker на ноутбуке",
+    "description": "Установить Docker Desktop и проверить compose-файлы.",
+    "date_added": "2026-12-13T10:04:50.854Z",
+    "due_date": "2026-12-10T10:04:50.851Z",
+    "priority": "N",
+    "completed": true
+  }
+}
+]

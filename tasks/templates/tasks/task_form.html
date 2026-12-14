@@ -1,0 +1,20 @@
+{% extends "tasks/base.html" %}
+{% load bootstrap4 %}
+
+{% block page_header %}
+    <h1>{% if is_new %}Новая задача{% else %}Изменить задачу{% endif %}</h1>
+{% endblock page_header %}
+
+{% block content %}
+    <form method="post" action="
+            {% if is_new %}{% url 'tasks:task_create' %}{% else %}{% url 'tasks:task_edit' task.id %}{% endif %}"
+          novalidate>
+        {% csrf_token %}
+        {% bootstrap_form form %}
+        <button type="submit" class="btn btn-primary">
+            {% if is_new %}Создать задачу{% else %}Сохранить изменения{% endif %}
+        </button>
+        <a class="btn btn-outline-secondary"
+           href="{% url 'tasks:task_list' %}">Отмена</a>
+    </form>
+{% endblock content %}
