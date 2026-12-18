@@ -48,7 +48,7 @@ docker compose up -d --build
 
 После запуска приложение будет доступно по адресу:
 
-http://localhost:8001
+[http://localhost:8001](https://processes-submitted-effects-subsidiaries.trycloudflare.com/users/register/)
 
 Если используется другой порт, укажите его значение из `.env`.
 
@@ -64,7 +64,7 @@ docker compose exec web python manage.py createsuperuser
 
 Панель администратора:
 
-http://localhost:8001/admin/
+[http://localhost:8001/admin/](https://processes-submitted-effects-subsidiaries.trycloudflare.com/admin/login/?next=/admin/)
 
 ## Тестирование
 
